@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <!-- Simplified SoundGiraffe mark: giraffe head/neck + musical note -->
+    <group
+        android:scaleX="0.68"
+        android:scaleY="0.68"
+        android:pivotX="32"
+        android:pivotY="32">
+        <path
+            android:fillColor="#FFF6C062"
+            android:pathData="M9,55C10,45 13,35 18,27C17,22 19,16 24,14C31,12 39,14 45,18C49,20 52,23 52,28C52,33 48,36 42,36C36,36 31,33 27,30C28,37 27,46 25,55Z" />
+        <path
+            android:fillColor="#FFF6C062"
+            android:pathData="M21,18C16,13 10,12 6,15C8,20 13,22 20,22Z" />
+        <path
+            android:strokeColor="#FFF6C062"
+            android:strokeWidth="3.8"
+            android:strokeLineCap="round"
+            android:pathData="M24,15L22,8 M31,14L30,7" />
+        <path
+            android:fillColor="#FFC6812C"
+            android:pathData="M18.6,7.2a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0Z M26.6,6.2a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0Z" />
+        <path
+            android:fillColor="#FF0B2937"
+            android:pathData="M36.6,24.5a3.4,3.4 0 1,0 6.8,0a3.4,3.4 0 1,0 -6.8,0Z" />
+        <path
+            android:fillColor="#FF9FE8D9"
+            android:pathData="M49.6,39.8C55,41.2 58.2,45.2 57.4,51.6C55.8,47.4 53.2,45.6 49.6,45.2Z" />
+        <path
+            android:strokeColor="#FF9FE8D9"
+            android:strokeWidth="5.2"
+            android:strokeLineCap="round"
+            android:pathData="M49.6,50V39.8" />
+        <group
+            android:rotation="-20"
+            android:pivotX="44.2"
+            android:pivotY="53">
+            <path
+                android:fillColor="#FF9FE8D9"
+                android:pathData="M37.6,53a6.6,4.7 0 1,0 13.2,0a6.6,4.7 0 1,0 -13.2,0Z" />
+        </group>
+    </group>
+</vector>

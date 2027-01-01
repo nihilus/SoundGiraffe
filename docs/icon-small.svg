@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SoundGiraffe"><title>SoundGiraffe</title>
+<!-- docs/icon.svg without its fine detail, for 64 px and below. -->
+<defs>
+  <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1b4a63"/>
+    <stop offset="1" stop-color="#0a2937"/>
+  </linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#ffd98a"/>
+    <stop offset="1" stop-color="#e8a43c"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#tile)">
+  <rect width="64" height="64" fill="url(#bg)"/>
+  <path d="M9 55C10 45 13 35 18 27C17 22 19 16 24 14C31 12 39 14 45 18C49 20 52 23 52 28C52 33 48 36 42 36C36 36 31 33 27 30C28 37 27 46 25 55Z" fill="url(#gold)"/>
+  <path d="M21 18C16 13 10 12 6 15C8 20 13 22 20 22Z" fill="url(#gold)"/>
+  <g stroke="url(#gold)" stroke-width="4" stroke-linecap="round">
+    <path d="M24 15L22 8"/>
+    <path d="M31 14L30 7"/>
+  </g>
+  <circle cx="22" cy="7.2" r="3.4" fill="#c6812c"/>
+  <circle cx="30" cy="6.2" r="3.4" fill="#c6812c"/>
+  <circle cx="40" cy="24.5" r="3.4" fill="#0b2937"/>
+  <path d="M49.6 39.8C55 41.2 58.2 45.2 57.4 51.6C55.8 47.4 53.2 45.6 49.6 45.2Z" fill="#9fe8d9"/>
+  <path d="M49.6 50V39.8" stroke="#9fe8d9" stroke-width="5.2" stroke-linecap="round"/>
+  <ellipse cx="44.2" cy="53" rx="7" ry="5" transform="rotate(-20 44.2 53)" fill="#9fe8d9"/>
+</g>
+</svg>

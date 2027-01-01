@@ -1,0 +1,11 @@
+<resources>
+    <color name="sg_orange">#FFF0C36D</color>
+    <color name="sg_navy">#FF253B54</color>
+    <color name="sg_lcd_bg">#FF0A120A</color>
+    <color name="sg_lcd_fg">#FF5BEB5B</color>
+    <color name="sg_chrome">#FF6E727A</color>
+    <color name="sg_raised">#FF8A8F98</color>
+    <color name="sg_bevel_light">#FFB4BAC2</color>
+    <color name="sg_bevel_dark">#FF363940</color>
+    <color name="sg_accent">#FF1B6FB2</color>
+</resources>

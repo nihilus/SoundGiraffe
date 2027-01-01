@@ -1,0 +1,2 @@
+-keep class com.soundgiraffe.app.data.** { *; }
+-keep class androidx.media3.** { *; }

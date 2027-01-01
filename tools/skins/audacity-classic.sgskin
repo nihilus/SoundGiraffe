@@ -1,0 +1,14 @@
+{
+  "name": "Audacity Classic",
+  "author": "SoundGiraffe Contributors",
+  "dark": false,
+  "chrome": "#D4D4D0",
+  "panel": "#B8C8DE",
+  "raised": "#E8E8E4",
+  "lcd_bg": "#1C2430",
+  "lcd_fg": "#7EC8FF",
+  "accent": "#3A6EA5",
+  "text": "#1A2433",
+  "bevel_light": "#FFFFFF",
+  "bevel_dark": "#6E747A"
+}

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=SoundGiraffe
+Comment=Music library manager and player
+Exec=soundgiraffe %f
+Icon=soundgiraffe
+Terminal=false
+Categories=Audio;AudioVideo;Player;Music;
+MimeType=audio/mpeg;audio/flac;audio/ogg;audio/x-wav;audio/mp4;
+StartupWMClass=SoundGiraffe

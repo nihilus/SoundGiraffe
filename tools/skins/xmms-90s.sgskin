@@ -1,0 +1,14 @@
+{
+  "name": "XMMS 90s",
+  "author": "SoundGiraffe Contributors",
+  "dark": true,
+  "chrome": "#1E2A44",
+  "panel": "#131B2E",
+  "raised": "#2C3C5C",
+  "lcd_bg": "#00080C",
+  "lcd_fg": "#2CE8B0",
+  "accent": "#3ED0C0",
+  "text": "#DCE7F5",
+  "bevel_light": "#4B6086",
+  "bevel_dark": "#0A101C"
+}

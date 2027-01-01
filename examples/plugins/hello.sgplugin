@@ -1,0 +1,7 @@
+# Declarative plugin: no native library required.
+name=Hello Declarative
+version=0.1.0
+kind=declarative
+action=summary
+value=
+enabled=1

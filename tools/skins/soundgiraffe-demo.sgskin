@@ -1,0 +1,14 @@
+{
+  "name": "SoundGiraffe Classic",
+  "author": "SoundGiraffe Contributors",
+  "dark": false,
+  "chrome": "#6E727A",
+  "panel": "#5A5E66",
+  "raised": "#8A8F98",
+  "lcd_bg": "#0A120A",
+  "lcd_fg": "#5BEB5B",
+  "accent": "#7AD86E",
+  "text": "#F2F2EE",
+  "bevel_light": "#B4BAC2",
+  "bevel_dark": "#363940"
+}

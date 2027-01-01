@@ -1,0 +1,72 @@
+{
+  "format": "soundgiraffe-multitrack",
+  "version": 1,
+  "name": "Demo Session",
+  "sample_rate": 44100,
+  "tempo_bpm": 120.0,
+  "time_signature": [4, 4],
+  "loop_start_ms": 0,
+  "loop_end_ms": 2500,
+  "tracks": [
+    {
+      "id": "t1",
+      "name": "Low Tone",
+      "color": "#4f8ef7",
+      "muted": false,
+      "solo": false,
+      "gain_db": 0.0,
+      "pan": -0.25,
+      "clips": [
+        {
+          "path": "examples/sessions/audio/tone_a.wav",
+          "offset_ms": 0,
+          "start_ms": 0,
+          "end_ms": null,
+          "gain_db": 0.0
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "name": "High Tone",
+      "color": "#ff8800",
+      "muted": false,
+      "solo": false,
+      "gain_db": -3.0,
+      "pan": 0.25,
+      "clips": [
+        {
+          "path": "examples/sessions/audio/tone_b.wav",
+          "offset_ms": 500,
+          "start_ms": 0,
+          "end_ms": null,
+          "gain_db": 0.0
+        }
+      ]
+    }
+  ],
+  "master_fx": {
+    "compressor": {
+      "enabled": false,
+      "threshold_db": -18.0,
+      "ratio": 3.0,
+      "attack_ms": 5.0,
+      "release_ms": 120.0
+    },
+    "delay": {
+      "enabled": false,
+      "time_ms": 250.0,
+      "feedback": 0.35,
+      "mix": 0.2
+    },
+    "reverb": {
+      "enabled": false,
+      "room_size": 0.5,
+      "damping": 0.5,
+      "mix": 0.2
+    },
+    "limiter_enabled": false,
+    "channel_gain_db": 0.0,
+    "pan": 0.0
+  }
+}
